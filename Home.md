@@ -28,6 +28,8 @@ The code I use when actively developing the project is `./execl.sh`, although yo
 If changes occur, make sure to also run `./fclean.sh` in order to do a fresh build.<br>
 Take note when using `./run.sh` that you do need to specify a file, for example `test.dern` that we use, you'd want to run the command as `./run.sh test.dern`.
 
+*Always check the bash files before running them as I can't make sure they always do what I've told you they do. Never ever run files that you don't know what they're doing.*
+
 ## Tools and Libraries
 Dern primarily uses these for active development:
 
