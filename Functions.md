@@ -42,7 +42,7 @@ func fac($number: n) -> $number {
 }
 ```
 ### Other Examples
-As of writing there's no direct for loop in place, although you can still use recursion to get a similar effect, something languages like [https://www.haskell.org/](Haskell) is known for with their immutable types and functional programming paradigm.
+As of writing there's no direct for loop in place, although you can still use recursion to get a similar effect, something languages like [Haskell](https://www.haskell.org/) is known for with their immutable types and functional programming paradigm.
 Check this example for a simple loop printing the number 0 - 9:
 ```dern
 func printNumLoop($number: n) -> $void {
