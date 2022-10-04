@@ -1,6 +1,7 @@
 ## Main Pages
 
 * [Home](https://github.com/Kirdow/Dern/wiki)
+    * [Setup/Build](https://github.com/Kirdow/Dern/wiki#project-clone-and-setup)
 
 ## Basics
 
