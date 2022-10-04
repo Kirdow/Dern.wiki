@@ -1,0 +1,37 @@
+Welcome to the Dern wiki!
+
+Dern is a Programming/Scripting Language developed by Kirdow as an experiment and mission to fulfill what I didn't finish in 2013. It's made fully in C++ and uses a Tokenizer-Lexer system as a base. Everything is custom written by me as a way to learn C++ and creating a programming language on my own has been one of my long term goals since I started. As I don't look at real language architecture when creating this, don't expect any huge performance gains compared to other languages. This is a project made for fun, and nothing more.
+
+## Installation
+At the current point in time, I have no release cycle set up. The only way to get a copy is to clone the repository and build the code from there.
+
+## Project clone and setup
+I'm currently making this under Arch Linux using G++ as a way to learn Linux based programming, coming from Windows primarily. I'm currently using Makefile together with G++, aiming for C++17.
+
+<ins>__1. Clone the repo__</ins>
+
+Open a terminal an run `git clone --recursive https://github.com/Kirdow/Dern`. I don't currently use any submodules but it's always a good idea to include `--recursive` just in case.
+
+<ins>__2. Bash files__</ins>
+
+Currently I'm using a set of 7 bash files for this project.
+* `./build.sh` <ins>-</ins> Runs the Makefile to build the code, as well as setting the required variables for the script to work correctly.
+* `./run.sh` <ins>-</ins> Runs the built binary.
+* `./clean.sh` <ins>-</ins> Cleans the project from object files and the pre-compiled header.
+* `./dclean.sh` <ins>-</ins> Cleans the built binary file.
+* `./fclean.sh` <ins>-</ins> File for running both `./clean.sh` and `./dclean.sh` at once.
+* `./exec.sh` <ins>-</ins> Runs `./fclean.sh`, `./build.sh` and `./run.sh` in that order.
+* `./execl.sh` <ins>-</ins> Runs `./exec.sh` on a loop waiting for key press after each iteration (cancel with Ctrl+C). Also supplies the default `test.dern` Dern file which contains test code for the latest feature worked on as of the current commit.
+
+The code I use when actively developing the project is `./execl.sh`, although you'll probably just use `./build.sh` and `./run.sh`.<br>
+If changes occur, make sure to also run `./fclean.sh` in order to do a fresh build.<br>
+Take note when using `./run.sh` that you do need to specify a file, for example `test.dern` that we use, you'd want to run the command as `./run.sh test.dern`.
+
+## Tools and Libraries
+Dern primarily uses these for active development:
+
+### **Software/Tools**
+- [<img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="Code" width="16" height="16"> Visual Studio Code](https://code.visualstudio.com/ "Visual Studio Code Website") as primary editor/IDE
+- [<picture><source media="(prefers-color-scheme: dark)" srcset="./images/heckert-dark.png"><img src="./images/heckert-light.png" alt="GNU" width="16" height="16"></picture> G++](https://gcc.gnu.org/ "GNU GCC Website") as compiler/linker
+- [<picture><source media="(prefers-color-scheme: dark)" srcset="./images/heckert-dark.png"><img src="./images/heckert-light.png" alt="GNU" width="16" height="16"></picture> Make](https://www.gnu.org/software/make/ "GNU Make Website") as build script
+- [<img src="https://en.cppreference.com/favicon.ico" alt="C++" width="16" height="16"> C++17](https://en.cppreference.com/w/cpp/17 "C++17 @ cppreference.com")
