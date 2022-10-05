@@ -2,8 +2,11 @@
 
 * [Home](https://github.com/Kirdow/Dern/wiki)
     * [Setup/Build](https://github.com/Kirdow/Dern/wiki#project-clone-and-setup)
+* [About](https://github.com/Kirdow/Dern/wiki/About)
+    * [Why the name 'Dern'?](https://github.com/Kirdow/Dern/wiki/About#why-the-name-dern)
+    * [How To Get Involved?](https://github.com/Kirdow/Dern/wiki/About#how-do-i-get-involved)
 
-## Basics
+## [Basics](https://github.com/Kirdow/Dern/wiki/Basics)
 
 * [Data Types](https://github.com/Kirdow/Dern/wiki/Data-Types)
     * [Value Types](https://github.com/Kirdow/Dern/wiki/Data-Types#value-types) (2)
@@ -13,6 +16,6 @@
 * [If-Statement](https://github.com/Kirdow/Dern/wiki/If-Statement)
 * [Functions](https://github.com/Kirdow/Dern/wiki/Functions)
 
-## Advanced
+## [Advanced](https://github.com/Kirdow/Dern/wiki/Advanced)
 
 * [Loops](https://github.com/Kirdow/Dern/wiki/Loops) (Recursion)
