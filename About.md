@@ -13,6 +13,8 @@ Now, in 2021 I decided to reboot the project, although that didn't get very far,
 ### What's next?
 This repository in particular won't be much of a collaboration, but I do leave the code open source to show what I've done, and I have it under MIT License as I feel any other license is needed, and other may find this useful. You may submit a PR or Issue if you want to, but remember this is a solo project with the choice of making the source public. Help is very much appreciated if it's bug fixes or other fixes, but major feature implementations won't be merged unless I've specifically asked for it by using the `help needed` label on an issue.
 
+This project in particular is also a way for me to learn Linux based development. Coming primarily from Windows I mostly have Windows based knowledge. With Dern however I'm currently using Arch Linux to develop this project. In doing so Windows isn't supported, but may still work.
+
 ## Why the name 'Dern'?
 The name as mentioned was decided already back in 2013 when I first made the project. I have been told the name means `Dark` or `Hidden` in some parts of the English language and its roots, but this is more of a coincidence than intention. The name comes from my real name, which is visible on my GitHub profile, by taking the first two letters of my first name, and taking the first and last letter of my last name, and combining them in that order. That makes the word Dern. It was the first that came to mind and it sounded cool so I rolled with it.
 ## How do I get involved
