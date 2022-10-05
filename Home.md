@@ -17,7 +17,7 @@ Open a terminal an run `git clone --recursive https://github.com/Kirdow/Dern`. T
 
 <ins>__2. Bash files__</ins>
 
-There's currently a set of 7 bash files in use n this project:
+There's currently a set of 7 bash files in use for this project:
 * `./build.sh` __-__ Runs the Makefile to build the code, as well as setting the required variables for the script to work correctly.
 * `./run.sh` __-__ Runs the built binary.
 * `./clean.sh` __-__ Cleans the project from object files and the pre-compiled header.
