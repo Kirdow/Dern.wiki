@@ -3,8 +3,8 @@ First we'll go through the requirements, then the forking/cloning and then how t
 
 ## Requirements
 For this, you have different options depending on your Operating System. Check for following sections for guides for your OS:
-- [Windows](https://github.com/Kirdow/Dern/wiki/Setup-Windows)
 - [Linux](https://github.com/Kirdow/Dern/wiki/Setup-Linux)
+- [Windows](https://github.com/Kirdow/Dern/wiki/Setup-Windows)
 - macOS __(Coming Soon)__
 
 Once you've completed those, you're ready to proceed
