@@ -1,7 +1,9 @@
 ## Main Pages
 
 * [Home](https://github.com/Kirdow/Dern/wiki)
-    * [Setup/Build](https://github.com/Kirdow/Dern/wiki#project-clone-and-setup)
+* [Setup Guide](https://github.com/Kirdow/Dern/wiki/Setup-Guide)
+    * [Linux](https://github.com/Kirdow/Dern/wiki/Setup-Linux)
+    * [Windows](https://github.com/Kirdow/Dern/wiki/Setup-Windows)
 * [About](https://github.com/Kirdow/Dern/wiki/About)
     * [Why the name 'Dern'?](https://github.com/Kirdow/Dern/wiki/About#why-the-name-dern)
     * [How To Get Involved?](https://github.com/Kirdow/Dern/wiki/About#how-do-i-get-involved)
